@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Sign In - MathSci Month</title>
+</head>
+<body>
+    <h2>MathSci Month<br>Sign In</h2>
+    <form>
+        <input type="text" id="username" placeholder="Enter your username"><br>
+        <input type="password" id="password" placeholder="Enter your password"><br>
+        <input type="button" py-click="account_authenticator" value="Sign in">
+    </form>
+    <div id="result"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>

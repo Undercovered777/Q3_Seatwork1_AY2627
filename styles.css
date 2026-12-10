@@ -1,0 +1,104 @@
+/* MathSci Month - sign in page */
+:root {
+    --navy: #14213d;
+    --teal: #0f8b8d;
+    --orange: #f28c28;
+    --paper: #f5f9ff;
+    --grid: #d6e4f5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--navy);
+    /* graph-paper background */
+    background-color: var(--paper);
+    background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+h2 {
+    text-align: center;
+    margin: 0 0 1rem;
+    line-height: 1.3;
+    letter-spacing: 1px;
+}
+
+/* Subtitle line under the title ("Sign In") */
+h2::after {
+    content: "\03C0  \00B7  \2211  \00B7  \221A  \00B7  \0394  \00B7  \221E";
+    display: block;
+    margin-top: .4rem;
+    font-size: .9rem;
+    color: var(--teal);
+    letter-spacing: 6px;
+}
+
+form {
+    width: min(90vw, 340px);
+    padding: 1.8rem;
+    background: #fff;
+    border-top: 6px solid var(--teal);
+    border-bottom: 6px solid var(--orange);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(20, 33, 61, .15);
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: .7rem .9rem;
+    margin-bottom: .9rem;
+    border: 2px solid var(--grid);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(15, 139, 141, .2);
+}
+
+input[type="button"],
+#result button {
+    width: 100%;
+    padding: .7rem;
+    border: none;
+    border-radius: 8px;
+    background: var(--teal);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+}
+
+input[type="button"]:hover,
+#result button:hover { background: var(--orange); }
+
+input[type="button"]:active,
+#result button:active { transform: scale(.98); }
+
+/* Message area where Python writes results */
+#result {
+    width: min(90vw, 340px);
+    margin-top: 1rem;
+    padding: .2rem;
+    text-align: center;
+    font-weight: 600;
+    min-height: 1.5rem;
+}
+
+#result a { text-decoration: none; }
+#result button { margin-top: .6rem; }
